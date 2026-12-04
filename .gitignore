@@ -1,0 +1,16 @@
+# Bí mật và cấu hình riêng: KHÔNG đưa lên Git
+Config/Local.xcconfig
+Config/Local.release.xcconfig
+.env
+.dev.vars
+backend/cloudflare-worker/.dev.vars
+backend/cloudflare-worker/.wrangler/
+backend/cloudflare-worker/node_modules/
+
+# Sinh ra tự động
+*.xcodeproj
+.build/
+DerivedData/
+mood-data/.venv/
+mood-data/__pycache__/
+.DS_Store

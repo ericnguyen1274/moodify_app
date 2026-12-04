@@ -1,0 +1,5 @@
+# Mỗi dòng: ID_PLAYLIST_YOUTUBE  nhãn1;nhãn2   (ID là phần sau list= trong link playlist)
+# Ví dụ (bỏ dấu # và thay bằng playlist của bạn):
+# PLxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx  piano
+# PLyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy  cn
+# PLzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz  rap;us

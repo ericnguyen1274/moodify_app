@@ -1,0 +1,3 @@
+// Sao chép thành Config/Local.release.xcconfig (nằm trong .gitignore). Bản Release chỉ cần máy chủ trung gian.
+YOUTUBE_PROXY_HOST = moodify-youtube-proxy.TEN-CUA-BAN.workers.dev
+YOUTUBE_PROXY_TOKEN = chuoi-bi-mat-giong-APP_TOKEN-tren-may-chu

@@ -1,0 +1,4 @@
+id,title,artist,youtubeID,valence,arousal
+weightless,Weightless,Marconi Union,,0.20,-0.90
+clair-de-lune,Clair de Lune,Debussy,,0.30,-0.80
+happy,Happy,Pharrell Williams,,0.90,0.60

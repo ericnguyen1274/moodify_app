@@ -1,0 +1,9 @@
+// Cấu hình bản RELEASE. Chỉ dùng máy chủ trung gian; khóa YouTube API không bao giờ được đưa vào bản phát hành.
+MOODIFY_REGION_CODE = VN
+YOUTUBE_PROXY_HOST =
+YOUTUBE_PROXY_TOKEN =
+
+#include? "Local.release.xcconfig"
+
+// Đặt SAU #include để dù ai lỡ điền khóa vào file local thì bản Release vẫn không nhận.
+YOUTUBE_API_KEY =

@@ -1,0 +1,18 @@
+name = "moodify-youtube-proxy"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+# Tùy chọn: giới hạn tốc độ và ngân sách ngày. Tạo namespace rồi dán id vào:
+#   npx wrangler kv namespace create RATE
+# [[kv_namespaces]]
+# binding = "RATE"
+# id = "DÁN_ID_KV_VÀO_ĐÂY"
+
+[vars]
+RATE_PER_MINUTE = "20"
+# Mỗi lần cache trượt tốn ~101 đơn vị; hạn mức mặc định 10.000/ngày nên tối đa ~95 lần. Để dư một chút:
+DAILY_SEARCH_BUDGET = "90"
+
+# Các biến bí mật KHÔNG đặt ở đây. Dùng lệnh:
+#   npx wrangler secret put YOUTUBE_API_KEY
+#   npx wrangler secret put APP_TOKEN     (tùy chọn)

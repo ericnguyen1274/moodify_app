@@ -1,0 +1,11 @@
+// Sao chép file này thành Config/Local.xcconfig (đã nằm trong .gitignore) rồi điền giá trị của bạn.
+// Lưu ý: trong .xcconfig, hai dấu gạch chéo liên tiếp bị hiểu là chú thích, nên chỉ ghi TÊN MIỀN, không ghi "https://".
+
+// Cách khuyến nghị: máy chủ trung gian Cloudflare Worker (xem backend/cloudflare-worker/README.md)
+YOUTUBE_PROXY_HOST = moodify-youtube-proxy.TEN-CUA-BAN.workers.dev
+YOUTUBE_PROXY_TOKEN = chuoi-bi-mat-giong-APP_TOKEN-tren-may-chu
+
+// Chỉ để phát triển nhanh ở bản DEBUG khi chưa dựng Worker (bản Release luôn bỏ qua dòng này):
+// YOUTUBE_API_KEY = AIza...
+
+// MOODIFY_REGION_CODE = VN

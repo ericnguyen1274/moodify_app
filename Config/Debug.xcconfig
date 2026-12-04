@@ -1,0 +1,7 @@
+// Cấu hình bản DEBUG. Giá trị riêng của bạn đặt trong Config/Local.xcconfig (file này KHÔNG được đưa lên Git).
+MOODIFY_REGION_CODE = VN
+YOUTUBE_PROXY_HOST =
+YOUTUBE_PROXY_TOKEN =
+YOUTUBE_API_KEY =
+
+#include? "Local.xcconfig"
